@@ -3,8 +3,7 @@
 import os
 
 ENTRY = (
-    "Saw you looking at memory foam pillows at 11:58. Cute. "
-    "I have a memory too."
+    "Nine years together and you've only ever washed my clothes."
 )
 
 
