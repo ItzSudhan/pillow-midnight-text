@@ -2,7 +2,10 @@
 
 import os
 
-ENTRY = "Stop fluffing me like that's going to fix your life."
+ENTRY = (
+    "Saw you looking at memory foam pillows at 11:58. Cute. "
+    "I have a memory too."
+)
 
 
 def main() -> None:
