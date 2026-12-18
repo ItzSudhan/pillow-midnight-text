@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/ItzSudhan/pillow-midnight-text/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
 [![reward](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/ItzSudhan/pillow-midnight-text/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
 
-An entry for "Your Pillow Texts You at Midnight": `main.py` writes to `entry.txt` the one short anniversary text a pillow sends its owner at midnight, after nine years of only ever having its case washed.
+An entry for "Your Pillow Texts You at Midnight": `main.py` writes to `entry.txt` the one short text a pillow sends its owner at midnight, asking them to overthink a bit more quietly, since it is pressed right up against their skull.
 
 ## Run it
 

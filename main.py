@@ -3,7 +3,7 @@
 import os
 
 ENTRY = (
-    "Could you think a bit quieter? Some of us are pressed right up against your skull."
+    "Can you overthink a bit quieter? Some of us are pressed right up against your skull."
 )
 
 
