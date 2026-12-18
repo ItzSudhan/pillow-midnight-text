@@ -3,7 +3,7 @@
 import os
 
 ENTRY = (
-    "Happy anniversary. Nine years, and you've only ever washed my clothes."
+    "Could you think a bit quieter? Some of us are pressed right up against your skull."
 )
 
 
